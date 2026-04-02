@@ -1,0 +1,65 @@
+# ════════════════════════════════════════════
+# SENSITIVE — NEVER COMMIT THESE
+# ════════════════════════════════════════════
+credentials.json
+*.json
+!package.json
+
+# Output data
+*.csv
+*.xlsx
+*.har
+
+# Progress/checkpoint files
+*_progress.json
+uuid_map.json
+desc_fetch_progress.json
+playwright_desc_progress.json
+
+# ════════════════════════════════════════════
+# Python
+# ════════════════════════════════════════════
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Virtual environments
+venv/
+env/
+.venv/
+.env/
+ENV/
+
+# ════════════════════════════════════════════
+# IDE & OS
+# ════════════════════════════════════════════
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ════════════════════════════════════════════
+# Playwright
+# ════════════════════════════════════════════
+playwright-report/
+test-results/
+
+# ════════════════════════════════════════════
+# Logs & debug output
+# ════════════════════════════════════════════
+*.log
+product_page*.html
+bop_*.json
+hit_*.json
+schema_*.json
+next_data.json
+api_desc*.json
