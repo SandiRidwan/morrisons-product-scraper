@@ -1,0 +1,98 @@
+MORRISONS ENDPOINT DETECTOR — LAPORAN
+Generated: 2026-03-30T13:44:30.908844
+================================================================================
+
+Total request dimonitor : 133
+Endpoint relevan        : 10
+Endpoint ada product    : 4
+
+================================================================================
+ENDPOINT YANG BERISI DATA PRODUK (PRIORITAS)
+================================================================================
+
+[Category API]
+URL    : https://groceries.morrisons.com/api/webproductpagews/v1/categories?decoration=false&categoryDepth=4
+Method : GET
+Status : 200
+C-Type : application/json;charset=utf-8
+Headers penting:
+  accept: application/json; charset=utf-8
+
+CURL COMMAND:
+curl -X GET 'https://groceries.morrisons.com/api/webproductpagews/v1/categories?decoration=false&categoryDepth=4' \
+  -H 'accept: application/json; charset=utf-8'
+
+RESPONSE PREVIEW (3000 char pertama):
+[{"childCategories":[{"childCategories":[],"name":"New This Week","categoryId":"cb7d594b-0696-4995-b3ca-8aa693886697","productCount":0,"breadcrumbs":[],"retailerCategoryId":"193929"}],"name":"New","categoryId":"1dfcd495-45fc-405d-a831-4c48ade8c2c5","productCount":0,"breadcrumbs":[],"retailerCategoryId":"192077"},{"childCategories":[{"childCategories":[{"childCategories":[],"name":"Avocados","categoryId":"748cf4c7-88ce-4311-ac0a-60747553f518","productCount":0,"breadcrumbs":[],"retailerCategoryId":"184005"},{"childCategories":[],"name":"Celery","categoryId":"71318055-3bc9-4f58-9f4b-0cecec3173b0","productCount":0,"breadcrumbs":[],"retailerCategoryId":"183982"},{"childCategories":[],"name":"Cucumber","categoryId":"6ac36a86-2d1e-425c-9e38-92a1a44aa2ea","productCount":0,"breadcrumbs":[],"retailerCategoryId":"183964"},{"childCategories":[{"childCategories":[],"name":"Gem & Romaine Lettuce","categoryId":"aac9203f-b2a9-482c-b30a-8f078aedfecf","productCount":0,"breadcrumbs":[],"retailerCategoryId":"183967"},{"childCategories":[],"name":"Iceberg Lettuce","categoryId":"cbdd76c4-8678-4ce9-a68a-4f9a5b96319f","productCount":0,"breadcrumbs":[],"retailerCategoryId":"183966"},{"childCategories":[],"name":"Round & Curly Lettuce","categoryId":"46c3f966-df5e-4e05-ac2f-966b10c73538","productCount":0,"breadcrumbs":[],"retailerCategoryId":"183969"}],"name":"Lettuce","categoryId":"4ea2a19b-524e-481f-9d71-6d579ffac8f0","productCount":0,"breadcrumbs":[],"retailerCategoryId":"183965"},{"childCategories"
+────────────────────────────────────────────────────────────────────────────────
+
+[Product Detail API]
+URL    : https://groceries.morrisons.com/api/webproductpagews/v5/products/bop?retailerProductId=214697011
+Method : GET
+Status : 404
+C-Type : application/json;charset=utf-8
+Headers penting:
+  accept: application/json; charset=utf-8
+
+CURL COMMAND:
+curl -X GET 'https://groceries.morrisons.com/api/webproductpagews/v5/products/bop?retailerProductId=214697011' \
+  -H 'accept: application/json; charset=utf-8'
+
+RESPONSE PREVIEW (3000 char pertama):
+{"exception":"com.ocadotechnology.jarjar.core.exception.JarJarRuntimeException","path":"/core-api/v5/products/bop","code":"product-page-ws-40","httpStatus":404,"error":"Not Found","message":"No productId exists for retailerProductId 214697011","moreInfo":"https://webshop-cloud.pages.tech.lastmile.com/projects/ws/product-page-ws/index.html#error-code-40","timestamp":"2026-03-30T05:43:48.029+00:00","status":404}
+────────────────────────────────────────────────────────────────────────────────
+
+[Search API]
+URL    : https://groceries.morrisons.com/api/search/v1/redirects/active?regionId=8b151c2b-6955-4017-b3b0-a1620e898908
+Method : GET
+Status : 200
+C-Type : application/json;charset=utf-8
+Headers penting:
+  accept: application/json; charset=utf-8
+
+CURL COMMAND:
+curl -X GET 'https://groceries.morrisons.com/api/search/v1/redirects/active?regionId=8b151c2b-6955-4017-b3b0-a1620e898908' \
+  -H 'accept: application/json; charset=utf-8'
+
+RESPONSE PREVIEW (3000 char pertama):
+[{"searchTerm":"present","targetPath":"https://groceries.morrisons.com/categories/toys-clothing-entertainment/gift-shop/166936?source=navigation"},{"searchTerm":"presents","targetPath":"https://groceries.morrisons.com/categories/toys-clothing-entertainment/gift-shop/166936?source=navigation"},{"searchTerm":"nutmeg nappies","targetPath":"https://groceries.morrisons.com/search?q=nutmeg%20nappies&sortBy=favorite&sublocationId=c179d35f-053f-4cbd-903f-05c65bd6c0d6"},{"searchTerm":"summer toys","targetPath":"https://groceries.morrisons.com/categories/toys-clothing-entertainment/toys-games/sports-outdoor-toys/166448?source=breadcrumbs"},{"searchTerm":"wigig","targetPath":"https://groceries.morrisons.com/categories/events-inspiration-ways-to-save/when-it-s-gone-it-s-gone/190005?source=navigation"},{"searchTerm":"toddler clothes","targetPath":"https://groceries.morrisons.com/categories/toys-clothing-entertainment/nutmeg-clothing/160745?sortBy=favorite"},{"searchTerm":"arabaca coffee","targetPath":"https://groceries.morrisons.com/categories/food-cupboard/coffee/186649?sortBy=favorite"},{"searchTerm":"arabica coffee","targetPath":"https://groceries.morrisons.com/categories/food-cupboard/coffee/186649?sortBy=favorite"},{"searchTerm":"hypoallergenic cat food","targetPath":"https://groceries.morrisons.com/search?q=cat+food&sortBy=favorite&sublocationId=faa5062c-e125-4573-a117-2bd36e3bab63"},{"searchTerm":"update app","targetPath":"https://www.morrisons.com/help/"},{"searchTerm":"wide leg j
+────────────────────────────────────────────────────────────────────────────────
+
+[Search API]
+URL    : https://groceries.morrisons.com/api/search/v1/suggestions/primary?searchTerm=&limit=20000&regionId=8b151c2b-6955-4017-b3b0-a1620e898908
+Method : GET
+Status : 200
+C-Type : application/json;charset=utf-8
+Headers penting:
+  accept: application/json; charset=utf-8
+
+CURL COMMAND:
+curl -X GET 'https://groceries.morrisons.com/api/search/v1/suggestions/primary?searchTerm=&limit=20000&regionId=8b151c2b-6955-4017-b3b0-a1620e898908' \
+  -H 'accept: application/json; charset=utf-8'
+
+RESPONSE PREVIEW (3000 char pertama):
+["milk","bread","crisps","eggs","cheese","potatoes","biscuits","easter eggs","chicken","tomatoes","salad","butter","bananas","fruit","carrots","cucumber","peppers","ham","pasta","mushrooms","onions","pizza","toilet roll","sausages","chocolate","chicken breast","bacon","lettuce","broccoli","apples","chocolate bars","multipack crisps","fresh vegetables","rice","kitchen roll","baked beans","water","mince","cereal","morrisons savers","grapes","strawberries","sweets","ice cream","greek yoghurt","semi skimmed milk","garlic bread","washing up liquid","frozen chips","cakes","yogurts","easter egg","bleach","soup","wraps","fresh fruit","ready meals","coleslaw","garlic","blueberries","toothpaste","tuna","yoghurts","chips","salmon","beans","hot cross buns","noodles","squash","mayonnaise","sugar","avocado","sweetcorn","orange juice","shower gel","double cream","microwave rice","bread rolls","oranges","crackers","pasta sauce","mince beef","chocolate biscuits","grated cheese","steak","cat food","spinach","spring onions","yoghurt","yorkshire pudding","raspberries","toilet rolls","honey","cauliflower","sweet potato","fish","sausage rolls","fabric conditioner","beef","chopped tomatoes","mini eggs","chicken thighs","cheese slices","frozen peas","snacks","cabbage","cake","fish fingers","gluten free","crumpets","red wine","cooked chicken","cream","sharing crisps","bagels","dog treats","tomato ketchup","savers","spaghetti","cottage cheese","custard","green beans","5% minced beef","tea bags","burge
+────────────────────────────────────────────────────────────────────────────────
+
+================================================================================
+SEMUA ENDPOINT LAINNYA
+================================================================================
+
+[API (unknown type)] GET https://groceries.morrisons.com/theme-assets/34586334-1774279083-bW9ycmlzb25zCg/icons/icons.svg
+  Status: 200
+
+[API (unknown type)] GET https://analytics.optimalpeople.fr/d.php?merchant_id=td_org_1828557&url=https%3A%2F%2Fgroceries.morrisons.com%2Fbrowse%2Ffood-cupboard
+  Status: 200
+
+[API (unknown type)] GET https://groceries.morrisons.com/cookie-consent
+  Status: 200
+
+[API (unknown type)] POST https://groceries.morrisons.com/events/v1/events
+  Status: 202
+
+[API (unknown type)] GET https://analytics.optimalpeople.fr/d.php?merchant_id=td_org_1828557&url=https%3A%2F%2Fgroceries.morrisons.com%2Fbrowse%2Fdrinks
+  Status: 200
+
+[API (unknown type)] GET https://analytics.optimalpeople.fr/d.php?merchant_id=td_org_1828557&url=https%3A%2F%2Fgroceries.morrisons.com%2Fproducts%2F214697011
+  Status: 200
+

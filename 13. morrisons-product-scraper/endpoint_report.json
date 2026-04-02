@@ -1,0 +1,158 @@
+{
+  "generated_at": "2026-03-30T13:44:30.908844",
+  "total_requests_monitored": 133,
+  "total_relevant_endpoints": 10,
+  "product_endpoints_count": 4,
+  "endpoints": [
+    {
+      "url": "https://groceries.morrisons.com/api/webproductpagews/v1/categories?decoration=false&categoryDepth=4",
+      "method": "GET",
+      "type": "Category API",
+      "resource_type": "fetch",
+      "headers": {
+        "accept": "application/json; charset=utf-8"
+      },
+      "body": "",
+      "curl": "curl -X GET 'https://groceries.morrisons.com/api/webproductpagews/v1/categories?decoration=false&categoryDepth=4' \\\n  -H 'accept: application/json; charset=utf-8'",
+      "found_at": "",
+      "response_status": 200,
+      "response_content_type": "application/json;charset=utf-8",
+      "response_preview": "[{\"childCategories\":[{\"childCategories\":[],\"name\":\"New This Week\",\"categoryId\":\"cb7d594b-0696-4995-b3ca-8aa693886697\",\"productCount\":0,\"breadcrumbs\":[],\"retailerCategoryId\":\"193929\"}],\"name\":\"New\",\"categoryId\":\"1dfcd495-45fc-405d-a831-4c48ade8c2c5\",\"productCount\":0,\"breadcrumbs\":[],\"retailerCategoryId\":\"192077\"},{\"childCategories\":[{\"childCategories\":[{\"childCategories\":[],\"name\":\"Avocados\",\"categoryId\":\"748cf4c7-88ce-4311-ac0a-60747553f518\",\"productCount\":0,\"breadcrumbs\":[],\"retailerCategoryId\":\"184005\"},{\"childCategories\":[],\"name\":\"Celery\",\"categoryId\":\"71318055-3bc9-4f58-9f4b-0cecec3173b0\",\"productCount\":0,\"breadcrumbs\":[],\"retailerCategoryId\":\"183982\"},{\"childCategories\":[],\"name\":\"Cucumber\",\"categoryId\":\"6ac36a86-2d1e-425c-9e38-92a1a44aa2ea\",\"productCount\":0,\"breadcrumbs\":[],\"retailerCategoryId\":\"183964\"},{\"childCategories\":[{\"childCategories\":[],\"name\":\"Gem & Romaine Lettuce\",\"categoryId\":\"aac9203f-b2a9-482c-b30a-8f078aedfecf\",\"productCount\":0,\"breadcrumbs\":[],\"retailerCategoryId\":\"183967\"},{\"childCategories\":[],\"name\":\"Iceberg Lettuce\",\"categoryId\":\"cbdd76c4-8678-4ce9-a68a-4f9a5b96319f\",\"productCount\":0,\"breadcrumbs\":[],\"retailerCategoryId\":\"183966\"},{\"childCategories\":[],\"name\":\"Round & Curly Lettuce\",\"categoryId\":\"46c3f966-df5e-4e05-ac2f-966b10c73538\",\"productCount\":0,\"breadcrumbs\":[],\"retailerCategoryId\":\"183969\"}],\"name\":\"Lettuce\",\"categoryId\":\"4ea2a19b-524e-481f-9d71-6d579ffac8f0\",\"productCount\":0,\"breadcrumbs\":[],\"retailerCategoryId\":\"183965\"},{\"childCategories\":[{\"childCategories\":[],\"name\":\"Multipacks\",\"categoryId\":\"1848ee82-da12-43df-8c1c-5bc11124ebff\",\"productCount\":0,\"breadcrumbs\":[],\"retailerCategoryId\":\"183980\"}],\"name\":\"Peppers\",\"categoryId\":\"5b152eaa-8f30-4ada-aae5-4c98edf2cac2\",\"productCount\":0,\"breadcrumbs\":[],\"retailerCategoryId\":\"183979\"},{\"childCategories\":[{\"childCategories\":[],\"name\":\"Leafy Bowls\",\"categoryId\":\"463da36d-9913-4a4d-81f7-7f447f26310b\",\"productCount\":0,\"breadcrumbs\":[],\"retailerCategoryId\":\"183977\"},{\"childCategories\":[],\"name\":\"Leafy Pasta Bowls\",\"categoryId\":\"942f014d-d7f9-403f-8ebb-39614860ba14\",\"productCount\":0,\"breadcrumbs\":[],\"retailerCategoryId\":\"183975\"},{\"childCategories\":[],\"name\":\"Mixed Leaves\",\"categoryId\":\"3c06aac5-a230-4edd-a8a3-775b90acca4a\",\"productCount\":0,\"breadcrumbs\":[],\"retailerCategoryId\":\"183971\"},{\"childCategories\":[],\"name\":\"Pasta Bowls\",\"categoryId\":\"bab83498-6b85-4f3d-8266-d9838a88b637\",\"productCount\":0,\"breadcrumbs\":[],\"retailerCategoryId\":\"183976\"},{\"childCategories\":[],\"name\":\"Rocket Salad\",\"categoryId\":\"8b11a0a7-e220-47bb-b60e-f51ebe2856b2\",\"productCount\":0,\"breadcrumbs\":[],\"retailerCategoryId\":\"183973\"},{\"childCategories\":[],\"name\":\"Watercress\",\"categoryId\":\"99eda284-3292-485b-9d0e-abb27dfb084d\",\"productCount\":0,\"breadcrumbs\":[],\"retailerCategoryId\":\"183974\"}],\"name\":\"Salad Bags & Bowls\",\"categoryId\":\"cb534a3a-685e-4c05-8130-7ff9cacf346e\",\"productCount\":0,\"breadcrumbs\":[],\"retailerCategoryId\":\"183970\"},{\"childCategories\":[{\"childCategories\":[],\"name\":\"Croutons\",\"categoryId",
+      "contains_product_data": true
+    },
+    {
+      "url": "https://groceries.morrisons.com/api/webproductpagews/v5/products/bop?retailerProductId=214697011",
+      "method": "GET",
+      "type": "Product Detail API",
+      "resource_type": "fetch",
+      "headers": {
+        "accept": "application/json; charset=utf-8"
+      },
+      "body": "",
+      "curl": "curl -X GET 'https://groceries.morrisons.com/api/webproductpagews/v5/products/bop?retailerProductId=214697011' \\\n  -H 'accept: application/json; charset=utf-8'",
+      "found_at": "",
+      "response_status": 404,
+      "response_content_type": "application/json;charset=utf-8",
+      "response_preview": "{\"exception\":\"com.ocadotechnology.jarjar.core.exception.JarJarRuntimeException\",\"path\":\"/core-api/v5/products/bop\",\"code\":\"product-page-ws-40\",\"httpStatus\":404,\"error\":\"Not Found\",\"message\":\"No productId exists for retailerProductId 214697011\",\"moreInfo\":\"https://webshop-cloud.pages.tech.lastmile.com/projects/ws/product-page-ws/index.html#error-code-40\",\"timestamp\":\"2026-03-30T05:43:48.029+00:00\",\"status\":404}",
+      "contains_product_data": true
+    },
+    {
+      "url": "https://groceries.morrisons.com/api/search/v1/redirects/active?regionId=8b151c2b-6955-4017-b3b0-a1620e898908",
+      "method": "GET",
+      "type": "Search API",
+      "resource_type": "fetch",
+      "headers": {
+        "accept": "application/json; charset=utf-8"
+      },
+      "body": "",
+      "curl": "curl -X GET 'https://groceries.morrisons.com/api/search/v1/redirects/active?regionId=8b151c2b-6955-4017-b3b0-a1620e898908' \\\n  -H 'accept: application/json; charset=utf-8'",
+      "found_at": "",
+      "response_status": 200,
+      "response_content_type": "application/json;charset=utf-8",
+      "response_preview": "[{\"searchTerm\":\"present\",\"targetPath\":\"https://groceries.morrisons.com/categories/toys-clothing-entertainment/gift-shop/166936?source=navigation\"},{\"searchTerm\":\"presents\",\"targetPath\":\"https://groceries.morrisons.com/categories/toys-clothing-entertainment/gift-shop/166936?source=navigation\"},{\"searchTerm\":\"nutmeg nappies\",\"targetPath\":\"https://groceries.morrisons.com/search?q=nutmeg%20nappies&sortBy=favorite&sublocationId=c179d35f-053f-4cbd-903f-05c65bd6c0d6\"},{\"searchTerm\":\"summer toys\",\"targetPath\":\"https://groceries.morrisons.com/categories/toys-clothing-entertainment/toys-games/sports-outdoor-toys/166448?source=breadcrumbs\"},{\"searchTerm\":\"wigig\",\"targetPath\":\"https://groceries.morrisons.com/categories/events-inspiration-ways-to-save/when-it-s-gone-it-s-gone/190005?source=navigation\"},{\"searchTerm\":\"toddler clothes\",\"targetPath\":\"https://groceries.morrisons.com/categories/toys-clothing-entertainment/nutmeg-clothing/160745?sortBy=favorite\"},{\"searchTerm\":\"arabaca coffee\",\"targetPath\":\"https://groceries.morrisons.com/categories/food-cupboard/coffee/186649?sortBy=favorite\"},{\"searchTerm\":\"arabica coffee\",\"targetPath\":\"https://groceries.morrisons.com/categories/food-cupboard/coffee/186649?sortBy=favorite\"},{\"searchTerm\":\"hypoallergenic cat food\",\"targetPath\":\"https://groceries.morrisons.com/search?q=cat+food&sortBy=favorite&sublocationId=faa5062c-e125-4573-a117-2bd36e3bab63\"},{\"searchTerm\":\"update app\",\"targetPath\":\"https://www.morrisons.com/help/\"},{\"searchTerm\":\"wide leg jeans\",\"targetPath\":\"https://groceries.morrisons.com/categories/toys-clothing-entertainment/nutmeg-clothing/160745?sortBy=favorite\"},{\"searchTerm\":\"collagen peptides\",\"targetPath\":\"https://groceries.morrisons.com/search?q=collagen\"},{\"searchTerm\":\"leather wipes\",\"targetPath\":\"https://groceries.morrisons.com/search?q=wipes&sortBy=favorite&sublocationId=43bedb5f-586e-4e58-85de-d053429e7d74\"},{\"searchTerm\":\"denim jacket\",\"targetPath\":\"https://groceries.morrisons.com/categories/toys-clothing-entertainment/nutmeg-clothing/160745?sortBy=favorite\"},{\"searchTerm\":\"bbq charcoal\",\"targetPath\":\"https://groceries.morrisons.com/categories/household/matches-firelighters/102129?source=navigation\"},{\"searchTerm\":\"5l water\",\"targetPath\":\"https://groceries.morrisons.com/categories/drinks/water/155115\"},{\"searchTerm\":\"water 5l\",\"targetPath\":\"https://groceries.morrisons.com/categories/drinks/water/155115\"},{\"searchTerm\":\"comicrelief\",\"targetPath\":\"https://groceries.morrisons.com/categories/toys-entertainment/donate-to-charity/181960?source=navigation\"},{\"searchTerm\":\"comic relief\",\"targetPath\":\"https://groceries.morrisons.com/categories/toys-entertainment/donate-to-charity/181960?source=navigation\"},{\"searchTerm\":\"fish offers\",\"targetPath\":\"https://groceries.morrisons.com/promotions/meat-fish/fish-seafood/184367?sortBy=relevance\"},{\"searchTerm\":\"baby boy clothing\",\"targetPath\":\"https://groceries.morrisons.com/categories/toys-clothing-entertainment/nutmeg-clothing/baby-clothing/191917?sortBy=favor",
+      "contains_product_data": true
+    },
+    {
+      "url": "https://groceries.morrisons.com/api/search/v1/suggestions/primary?searchTerm=&limit=20000&regionId=8b151c2b-6955-4017-b3b0-a1620e898908",
+      "method": "GET",
+      "type": "Search API",
+      "resource_type": "fetch",
+      "headers": {
+        "accept": "application/json; charset=utf-8"
+      },
+      "body": "",
+      "curl": "curl -X GET 'https://groceries.morrisons.com/api/search/v1/suggestions/primary?searchTerm=&limit=20000&regionId=8b151c2b-6955-4017-b3b0-a1620e898908' \\\n  -H 'accept: application/json; charset=utf-8'",
+      "found_at": "",
+      "response_status": 200,
+      "response_content_type": "application/json;charset=utf-8",
+      "response_preview": "[\"milk\",\"bread\",\"crisps\",\"eggs\",\"cheese\",\"potatoes\",\"biscuits\",\"easter eggs\",\"chicken\",\"tomatoes\",\"salad\",\"butter\",\"bananas\",\"fruit\",\"carrots\",\"cucumber\",\"peppers\",\"ham\",\"pasta\",\"mushrooms\",\"onions\",\"pizza\",\"toilet roll\",\"sausages\",\"chocolate\",\"chicken breast\",\"bacon\",\"lettuce\",\"broccoli\",\"apples\",\"chocolate bars\",\"multipack crisps\",\"fresh vegetables\",\"rice\",\"kitchen roll\",\"baked beans\",\"water\",\"mince\",\"cereal\",\"morrisons savers\",\"grapes\",\"strawberries\",\"sweets\",\"ice cream\",\"greek yoghurt\",\"semi skimmed milk\",\"garlic bread\",\"washing up liquid\",\"frozen chips\",\"cakes\",\"yogurts\",\"easter egg\",\"bleach\",\"soup\",\"wraps\",\"fresh fruit\",\"ready meals\",\"coleslaw\",\"garlic\",\"blueberries\",\"toothpaste\",\"tuna\",\"yoghurts\",\"chips\",\"salmon\",\"beans\",\"hot cross buns\",\"noodles\",\"squash\",\"mayonnaise\",\"sugar\",\"avocado\",\"sweetcorn\",\"orange juice\",\"shower gel\",\"double cream\",\"microwave rice\",\"bread rolls\",\"oranges\",\"crackers\",\"pasta sauce\",\"mince beef\",\"chocolate biscuits\",\"grated cheese\",\"steak\",\"cat food\",\"spinach\",\"spring onions\",\"yoghurt\",\"yorkshire pudding\",\"raspberries\",\"toilet rolls\",\"honey\",\"cauliflower\",\"sweet potato\",\"fish\",\"sausage rolls\",\"fabric conditioner\",\"beef\",\"chopped tomatoes\",\"mini eggs\",\"chicken thighs\",\"cheese slices\",\"frozen peas\",\"snacks\",\"cabbage\",\"cake\",\"fish fingers\",\"gluten free\",\"crumpets\",\"red wine\",\"cooked chicken\",\"cream\",\"sharing crisps\",\"bagels\",\"dog treats\",\"tomato ketchup\",\"savers\",\"spaghetti\",\"cottage cheese\",\"custard\",\"green beans\",\"5% minced beef\",\"tea bags\",\"burger buns\",\"onion\",\"whole chicken\",\"olive oil\",\"tinned tomatoes\",\"tomato puree\",\"oat milk\",\"pot noodle\",\"shampoo\",\"weetabix\",\"pepsi max\",\"dishwasher tablets\",\"dark chocolate\",\"peas\",\"celery\",\"apple juice\",\"vegetables\",\"coconut milk\",\"frozen pizza\",\"tissues\",\"cream cheese\",\"lemons\",\"burgers\",\"sourdough bread\",\"peanut butter\",\"beetroot\",\"lamb\",\"jam\",\"frozen ready meals\",\"pepper\",\"instant coffee\",\"cherry tomatoes\",\"quiche\",\"fairy washing up liquid\",\"cereal bars\",\"pears\",\"white wine\",\"bin bags\",\"paracetamol\",\"gravy\",\"hummus\",\"mozzarella\",\"frozen veg\",\"passata\",\"pork\",\"lemonade\",\"red onions\",\"prawns\",\"veg\",\"rice cakes\",\"corned beef\",\"yogurt\",\"parsnips\",\"pineapple\",\"cooked ham\",\"olives\",\"granulated sugar\",\"protein\",\"frozen\",\"heinz soup\",\"rolls\",\"granola\",\"courgette\",\"baby wipes\",\"melon\",\"dog food\",\"sour cream\",\"frozen fruit\",\"sandwich filler\",\"popcorn\",\"chorizo\",\"lemon\",\"salt\",\"sparkling water\",\"tenderstem broccoli\",\"cheddar cheese\",\"naan bread\",\"chicken nuggets\",\"tortilla wraps\",\"banana\",\"baby potatoes\",\"porridge\",\"nuts\",\"stuffing\",\"ice lollies\",\"mashed potato\",\"plain flour\",\"pancakes\",\"croissants\",\"cat treats\",\"kidney beans\",\"parmesan cheese\",\"jacket potato\",\"air freshener\",\"curry sauce\",\"baking potatoes\",\"ginger\",\"juice\",\"whole milk\",\"flavoured water\",\"pitta bread\",\"fresh cream cakes\",\"red pepper\",\"halloumi\",\"pies\",\"prosecco\",\"morrisons biscuits\",\"pork pies\",\"soy sauce\",\"leeks\",\"stir fry\",\"meatballs\",\"protein yoghurt\",\"pesto\",\"salad cream\",\"tin foil\",\"basmati rice\",\"jelly\",\"iceberg",
+      "contains_product_data": true
+    },
+    {
+      "url": "https://groceries.morrisons.com/theme-assets/34586334-1774279083-bW9ycmlzb25zCg/icons/icons.svg",
+      "method": "GET",
+      "type": "API (unknown type)",
+      "resource_type": "other",
+      "headers": {},
+      "body": "",
+      "curl": "curl -X GET 'https://groceries.morrisons.com/theme-assets/34586334-1774279083-bW9ycmlzb25zCg/icons/icons.svg'",
+      "found_at": "",
+      "response_status": 200,
+      "response_content_type": "image/svg+xml",
+      "response_preview": ""
+    },
+    {
+      "url": "https://analytics.optimalpeople.fr/d.php?merchant_id=td_org_1828557&url=https%3A%2F%2Fgroceries.morrisons.com%2Fbrowse%2Ffood-cupboard",
+      "method": "GET",
+      "type": "API (unknown type)",
+      "resource_type": "fetch",
+      "headers": {},
+      "body": "",
+      "curl": "curl -X GET 'https://analytics.optimalpeople.fr/d.php?merchant_id=td_org_1828557&url=https%3A%2F%2Fgroceries.morrisons.com%2Fbrowse%2Ffood-cupboard'",
+      "found_at": "",
+      "response_status": 200,
+      "response_content_type": "application/json;charset=utf-8",
+      "response_preview": "eyJzdWNjZXNzIjp0cnVlLCJkYXRhX2FuYWx5dGljcyI6ImRGcnIzWHV4eWRRd0ZxcVoxQWRvcVBVQ0dIQldqdWdpaml5VHk2cDhKbmYzWm1WeXFMeGZpT2k4VWZXZUVHWmwiLCJjbHVzdGVyaW5nX2RhdGEiOiI2T0dmY3JSY3A4dTFTY0xnIiwiaV8wIjoiS0tmbEptWWExcTIxdlVoRiIsImlfMSI6IndTamlqZVdFc3dkc21VVkQiLCJpXzIiOiJva2o1V2FJbTR1UXNtQmZZIiwiaV8zIjoieUtPbjVUUW51aXdlTmVodCIsImlfNCI6InRBVzhNRXJEcTQxclFqM1kiLCJpXzUiOiJqbnhjNjBFZzBWYzE3amVvIiwiaV82IjoiNmFKbUJrN2JpS2lqY2ZaaCIsImlfNyI6Ikt1dDgxNHR2aXBhbzlqRUoiLCJpXzgiOiI0Nzg0In0=",
+      "contains_product_data": false
+    },
+    {
+      "url": "https://groceries.morrisons.com/cookie-consent",
+      "method": "GET",
+      "type": "API (unknown type)",
+      "resource_type": "fetch",
+      "headers": {},
+      "body": "",
+      "curl": "curl -X GET 'https://groceries.morrisons.com/cookie-consent'",
+      "found_at": "",
+      "response_status": 200,
+      "response_content_type": "application/json;charset=utf-8",
+      "response_preview": "{\"privacyAccepted\":true,\"selectedPlanId\":true,\"global_sid\":true,\"JSESSIONID\":true,\"VISITORID\":true,\"sso.nonce\":true,\"sso.state\":true,\"sso.loginComplete\":true,\"sso.registrationComplete\":true,\"sso.rr\":true,\"sso.lr\":true,\"ageConfirmed\":true,\"sso.codeVerifier\":true,\"COOKIE_CONSENT\":true,\"bs\":true,\"AWSALBCORS\":true,\"TS0128e7e3\":true,\"W3SESSIONID\":true,\"TS01bad5b1\":true,\"OptanonAlertBoxClosed\":true,\"TREACLE\":true,\"TS01f298bd\":true,\"TS01ae7d80\":true,\"userId\":true,\"fbm_1404785583091061\":true,\"TS016eba65\":true,\"LAST_REQUEST_TIME\":true,\"AWSALB\":true,\"QueueITAccepted-SDFrts345E-V3_morrisonsshop\":true,\"TS014ca8d7\":true,\"TS0179b395\":true,\"_ScCbts\":true,\"TS01355aa5\":true,\"LOB\":true,\"TS01ee839e\":true,\"OptanonConsent\":true,\"TS013314d8\":true,\"TS01bb9aaf\":true,\"_dc_gtm_UA-xxxxxxxx\":true,\"TS0136eff5\":true,\"TS01225355\":true,\"userid\":true,\"smc_refresh\":true,\"TS010aca07\":true,\"TS01223f71\":true,\"TS016e6f71\":true,\"TS01ac0761\":true,\"TS0143d279\":true,\"MORRISONSSESSIONID\":true,\"TS01a0ce09\":true,\"BP\":true}",
+      "contains_product_data": false
+    },
+    {
+      "url": "https://groceries.morrisons.com/events/v1/events",
+      "method": "POST",
+      "type": "API (unknown type)",
+      "resource_type": "fetch",
+      "headers": {
+        "accept": "text/plain, */*; q=0.01",
+        "content-type": "application/json"
+      },
+      "body": "[{\"pageEvent\":{\"id\":\"dc746738-25c0-4957-9bca-11f1411257e4\",\"sessionId\":\"3f756ad9-f894-4b4d-a961-005bee5a3ade\",\"timestamp\":\"2026-03-30T06:42:20+01:00\",\"pageViewId\":\"319d9c94-56ea-469b-9181-f5a0abbe5302\",\"bannerId\":\"4b85987b-1398-4173-a0c1-3546047c9d74\",\"pageEventType\":\"PERFORMANCE\",\"pageEventDescription\":\"Performance mark for the changing of a route\",\"pageEventAttributes\":[{\"type\":\"name\",\"value\":\"PERFORMANCE_ROUTE_CHANGE\"},{\"type\":\"pageName\",\"value\":\"UNDEFINED\"},{\"type\":\"timestamp\",\"value\":18143.20000001788},{\"type\":\"isFullPageLoad\",\"value\":true}]}},{\"pageViewEvent\":{\"id\":\"319d9c94-56ea-469b-9181-f5a0abbe5302\",\"timestamp\":\"2026-03-30T06:42:20+01:00\",\"regionId\":\"8b151c2b-6955-4017-b3b0-a1620e898908\",\"bannerId\":\"4b85987b-1398-4173-a0c1-3546047c9d74\",\"location\":\"/browse/food-cupboard\",\"pageType\":\"UNDEFINED\",\"referer\":\"https://groceries.morrisons.com/browse/food-cupboard\",\"sessionId\":\"3f756ad9-f894-4b4d-a961-005bee5a3ade\",\"source\":null,\"sourceEventId\":null,\"transactionId\":null,\"statistics\":{\"isFullPageLoad\":true,\"routeChangeCount\":1},\"basketTotalAmount\":\"0.00\"}},{\"pageAttributesEvent\":{\"id\":\"092a6eb6-8019-4f43-802e-425294f02b0d\",\"sessionId\":\"3f756ad9-f894-4b4d-a961-005bee5a3ade\",\"timestamp\":\"2026-03-30T06:42:20+01:00\",\"pageViewId\":\"319d9c94-56ea-469b-9181-f5a0abbe5302\",\"bannerId\":\"4b85987b-1398-4173-a0c1-3546047c9d74\",\"pageAttributes\":[{\"pageAttributeType\":\"DISPLAY_THEME\",\"pageAttributeValues\":[\"light\"]},{\"pageAttributeType\":\"DEVICE_FONT_SIZE\",\"pageAttributeValues\":[14]},{\"pageAttributeType\":\"FONT_SCALING\",\"pageAttributeValues\":[1]}]}},{\"pageAttributeEvent\":{\"id\":\"9cafd7e7-3904-404b-93a3-529085b345c1\",\"sessionId\":\"3f756ad9-f894-4b4d-a961-005bee5a3ade\",\"timestamp\":\"2026-03-30T06:42:20+01:00\",\"pageViewId\":\"319d9c94-56ea-469b-9181-f5a0abbe5302\",\"bannerId\":\"4b85987b-1398-4173-a0c1-3546047c9d74\",\"pageAttributeType\":\"ENABLED_FEATURES\",\"pageAttributeValues\":[\"cbfm.cvop\",\"lipc\",\"fppco\",\"sm.bnnr\",\"bt.top\",\"rvws.help\",\"rs2\",\"sss\",\"rvws\",\"ppiac\",\"cf.sp.comp\",\"cf.tt.flx\",\"faro\",\"so.",
+      "curl": "curl -X POST 'https://groceries.morrisons.com/events/v1/events' \\\n  -H 'accept: text/plain, */*; q=0.01' \\\n  -H 'content-type: application/json' \\\n  -d '[{\"pageEvent\":{\"id\":\"dc746738-25c0-4957-9bca-11f1411257e4\",\"sessionId\":\"3f756ad9-f894-4b4d-a961-005bee5a3ade\",\"timestamp\":\"2026-03-30T06:42:20+01:00\",\"pageViewId\":\"319d9c94-56ea-469b-9181-f5a0abbe5302\",\"bannerId\":\"4b85987b-1398-4173-a0c1-3546047c9d74\",\"pageEventType\":\"PERFORMANCE\",\"pageEventDescription\":\"Performance mark for the changing of a route\",\"pageEventAttributes\":[{\"type\":\"name\",\"value\":\"PERFORMANCE_ROUTE_CHANGE\"},{\"type\":\"pageName\",\"value\":\"UNDEFINED\"},{\"type\":\"timestamp\",\"value\":18143.'",
+      "found_at": "https://groceries.morrisons.com/browse/food-cupboard",
+      "response_status": 202,
+      "response_content_type": "application/json",
+      "response_preview": "{}",
+      "contains_product_data": false
+    },
+    {
+      "url": "https://analytics.optimalpeople.fr/d.php?merchant_id=td_org_1828557&url=https%3A%2F%2Fgroceries.morrisons.com%2Fbrowse%2Fdrinks",
+      "method": "GET",
+      "type": "API (unknown type)",
+      "resource_type": "fetch",
+      "headers": {},
+      "body": "",
+      "curl": "curl -X GET 'https://analytics.optimalpeople.fr/d.php?merchant_id=td_org_1828557&url=https%3A%2F%2Fgroceries.morrisons.com%2Fbrowse%2Fdrinks'",
+      "found_at": "https://groceries.morrisons.com/browse/drinks",
+      "response_status": 200,
+      "response_content_type": "application/json;charset=utf-8",
+      "response_preview": "eyJzdWNjZXNzIjp0cnVlLCJkYXRhX2FuYWx5dGljcyI6IklpbW5tWWdlaGg0b0RTSE9YcFRVWFJxaW9SaTgydkVIbm0zYmo5NFpIWnp3d0pOOTE1OU5jM2swb3lTbkxzQVYiLCJjbHVzdGVyaW5nX2RhdGEiOiJqQXRRaTBZQ0tXMng3NzRBIiwiaV8wIjoiSWEzOWxpYVRrNm9iVnpidCIsImlfMSI6InlJQkhDVWs2dVdZemI0VFoiLCJpXzIiOiJYZmVXaWpzYzVacFNSS1FDIiwiaV8zIjoiZkxLT2JFb1RpcDcyeUNWTSIsImlfNCI6IjdwNDJHSWZLbUYxWEptT3kiLCJpXzUiOiJNdGtac3hlOFN1QUpma3UwIiwiaV82IjoiSEVKRnRGaHlCOThtWmNuTCIsImlfNyI6ImxkeXRBMTMzaHZYU2hMbDMiLCJpXzgiOiI0Nzg0In0=",
+      "contains_product_data": false
+    },
+    {
+      "url": "https://analytics.optimalpeople.fr/d.php?merchant_id=td_org_1828557&url=https%3A%2F%2Fgroceries.morrisons.com%2Fproducts%2F214697011",
+      "method": "GET",
+      "type": "API (unknown type)",
+      "resource_type": "fetch",
+      "headers": {},
+      "body": "",
+      "curl": "curl -X GET 'https://analytics.optimalpeople.fr/d.php?merchant_id=td_org_1828557&url=https%3A%2F%2Fgroceries.morrisons.com%2Fproducts%2F214697011'",
+      "found_at": "https://groceries.morrisons.com/products/214697011",
+      "response_status": 200,
+      "response_content_type": "application/json;charset=utf-8",
+      "response_preview": "eyJzdWNjZXNzIjp0cnVlLCJkYXRhX2FuYWx5dGljcyI6IjJVTVQ4dTJwSldQTG5oUTBGRTQ3OGlSV1pVemZ2TlRtaUJkMTJXUWlDdUVRSHMyM2xyZzR4ejNEbVJJN3BJSWUiLCJjbHVzdGVyaW5nX2RhdGEiOiI1ZUxWUmtxY0xqVHFLWkVDIiwiaV8wIjoibjV2S1RWZVhBejNFMmtRQiIsImlfMSI6Inl2Sk5OSUpoMFNVb0ZsYUciLCJpXzIiOiJBeWpXb1hPblZhMjhHNmo3IiwiaV8zIjoiaHplNENzTG00TFFocGppbyIsImlfNCI6IjRDQzRiUWZuOHY2eDdQeXYiLCJpXzUiOiJlUFZ3TDBzVVJ5SFNhRjdHIiwiaV82IjoiNkI1OXE5a3R3R0FSNE9yaiIsImlfNyI6IlRRdXlTOXdxU0hvd0NtN0IiLCJpXzgiOiI0Nzg0In0=",
+      "contains_product_data": false
+    }
+  ]
+}

@@ -1,0 +1,132 @@
+=== DEBUG MODE ===
+  Init session... cookies: ['VISITORID', 'AWSALBTG', 'AWSALBTGCORS', 'AWSALB', 'AWSALBCORS', 'global_sid']
+
+Total produk di kategori: 0
+nextPageToken: ae83e885-0356-44ba-9a9c-25b6e72d3e2e
+Produk di page ini: 5
+
+additionalPageInfo: {
+  "categories": [
+    {
+      "childCategories": [],
+      "name": "Breakfast Cereal",
+      "categoryId": "e6d533cf-4c50-402b-9fde-1e1edf78ddfc",
+      "productCount": 379,
+      "imageProductId": "550a949f-fd17-40cd-88f1-5c2fe00c0ebe",
+      "breadcrumbs": [
+        {
+          "name": "Food Cupboard",
+          "categoryId": "c2fe6663-6cbf-4ed5-86f1-c306d0360dfb",
+          "retailerCategoryId": "102705"
+        },
+        {
+          "name": "Breakfast Cereal",
+          "categoryId": "e6d
+metadata: {
+  "nextPageToken": "ae83e885-0356-44ba-9a9c-25b6e72d3e2e"
+}
+
+─── PRODUK 1 ───
+{
+  "productId": "b5f95021-2929-4170-835b-1f006a32f5ee",
+  "retailerProductId": "108407216",
+  "type": "REGULAR",
+  "externalAdvertId": "108407216_6wZHAQlpTfbh6ofLJf6SrR_e9d3455b-4133-4877-9068-601e0f460eb4",
+  "featuredProductCampaign": {
+    "campaignId": "6wZHAQlpTfbh6ofLJf6SrR",
+    "campaignName": "Cat Featured Products Food Cupboard",
+    "externalAdvertId": "108407216_6wZHAQlpTfbh6ofLJf6SrR_e9d3455b-4133-4877-9068-601e0f460eb4",
+    "trackId": "108407216_6wZHAQlpTfbh6ofLJf6SrR_e9d3455b-4133-4877-9068-601e0f460eb4",
+    "source": "CONTENTFUL",
+    "pricingModel": "FIXED_TENANCY"
+  },
+  "name": "Morrisons The Best Strawberry Conserve  340g",
+  "brand": "Morrisons The Best",
+  "packSizeDescription": "340g",
+  "price": {
+    "amount": "2.55",
+    "currency": "GBP"
+  },
+  "unitPrice": {
+
+
+→ Transformed:
+  shop_product_id: 108407216
+  Name: Morrisons The Best Strawberry Conserve  340g
+  Brand: Morrisons The Best
+  Price: £2.55
+  Image1: https://groceries.morrisons.com/productimages/540/108407216.webp
+  Image2: https://groceries.morrisons.com/productimages/270/108407216.webp
+  Product_URL: https://groceries.morrisons.com/products/morrisons-the-best-strawberry-conserve-340g/108407216
+  category_path: Morrisons > Food Cupboard
+  others1: Unit Price: £7.50 per kg
+
+─── PRODUK 2 ───
+{
+  "productId": "f663f631-5406-4835-a6f8-52ca0e1044ff",
+  "retailerProductId": "113838774",
+  "type": "REGULAR",
+  "externalAdvertId": "113838774_6wZHAQlpTfbh6ofLJf6SrR_8df3267c-f5b7-421f-9921-1bad4e790694",
+  "featuredProductCampaign": {
+    "campaignId": "6wZHAQlpTfbh6ofLJf6SrR",
+    "campaignName": "Cat Featured Products Food Cupboard",
+    "externalAdvertId": "113838774_6wZHAQlpTfbh6ofLJf6SrR_8df3267c-f5b7-421f-9921-1bad4e790694",
+    "trackId": "113838774_6wZHAQlpTfbh6ofLJf6SrR_8df3267c-f5b7-421f-9921-1bad4e790694",
+    "source": "CONTENTFUL",
+    "pricingModel": "FIXED_TENANCY"
+  },
+  "name": "Morrisons The Best Colombian Instant Coffee   100g",
+  "brand": "Morrisons The Best",
+  "packSizeDescription": "100g",
+  "price": {
+    "amount": "3.50",
+    "currency": "GBP"
+  },
+  "unitPric
+
+→ Transformed:
+  shop_product_id: 113838774
+  Name: Morrisons The Best Colombian Instant Coffee   100g
+  Brand: Morrisons The Best
+  Price: £3.50
+  Image1: https://groceries.morrisons.com/productimages/540/113838774.webp
+  Image2: https://groceries.morrisons.com/productimages/270/113838774.webp
+  Product_URL: https://groceries.morrisons.com/products/morrisons-the-best-colombian-instant-coffee-100g/113838774
+  category_path: Morrisons > Food Cupboard
+  others1: Unit Price: £35.00 per kg
+
+─── PRODUK 3 ───
+{
+  "productId": "f1f4d7ba-1de0-4a7f-8a18-c2745934b06a",
+  "retailerProductId": "113426884",
+  "type": "REGULAR",
+  "externalAdvertId": "display_zVv5EApGChEMq0xE2lHbkH7PXpsKCwoJMTEzNDI2ODg0EgAaDAjom8nOBhD9w8aPASICCAE=",
+  "featuredProductCampaign": {
+    "campaignId": "0",
+    "campaignName": "CitrusAdCampaign",
+    "externalAdvertId": "display_zVv5EApGChEMq0xE2lHbkH7PXpsKCwoJMTEzNDI2ODg0EgAaDAjom8nOBhD9w8aPASICCAE=",
+    "trackId": "display_zVv5EApGChEMq0xE2lHbkH7PXpsKCwoJMTEzNDI2ODg0EgAaDAjom8nOBhD9w8aPASICCAE=",
+    "source": "CITRUS_AD",
+    "pricingModel": "AUCTION_BASED"
+  },
+  "name": "PG Tips Original 160 Tea Bags",
+  "brand": "Pg Tips",
+  "packSizeDescription": "464g",
+  "price": {
+    "amount": "4.95",
+    "currency": "GBP"
+  },
+  "unitPrice": {
+    "price": {
+      "amount": "10
+
+→ Transformed:
+  shop_product_id: 113426884
+  Name: PG Tips Original 160 Tea Bags 464g
+  Brand: Pg Tips
+  Price: £4.95
+  Image1: https://groceries.morrisons.com/productimages/540/113426884.webp
+  Image2: https://groceries.morrisons.com/productimages/270/113426884.webp
+  Product_URL: https://groceries.morrisons.com/products/pg-tips-original-160-tea-bags-464g/113426884
+  category_path: Morrisons > Food Cupboard
+  others1: Unit Price: £10.67 per kg

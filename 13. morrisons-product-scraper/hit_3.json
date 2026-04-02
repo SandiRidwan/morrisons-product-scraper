@@ -1,0 +1,887 @@
+[
+  {
+    "searchTerm": "present",
+    "targetPath": "https://groceries.morrisons.com/categories/toys-clothing-entertainment/gift-shop/166936?source=navigation"
+  },
+  {
+    "searchTerm": "presents",
+    "targetPath": "https://groceries.morrisons.com/categories/toys-clothing-entertainment/gift-shop/166936?source=navigation"
+  },
+  {
+    "searchTerm": "nutmeg nappies",
+    "targetPath": "https://groceries.morrisons.com/search?q=nutmeg%20nappies&sortBy=favorite&sublocationId=c179d35f-053f-4cbd-903f-05c65bd6c0d6"
+  },
+  {
+    "searchTerm": "summer toys",
+    "targetPath": "https://groceries.morrisons.com/categories/toys-clothing-entertainment/toys-games/sports-outdoor-toys/166448?source=breadcrumbs"
+  },
+  {
+    "searchTerm": "wigig",
+    "targetPath": "https://groceries.morrisons.com/categories/events-inspiration-ways-to-save/when-it-s-gone-it-s-gone/190005?source=navigation"
+  },
+  {
+    "searchTerm": "toddler clothes",
+    "targetPath": "https://groceries.morrisons.com/categories/toys-clothing-entertainment/nutmeg-clothing/160745?sortBy=favorite"
+  },
+  {
+    "searchTerm": "arabaca coffee",
+    "targetPath": "https://groceries.morrisons.com/categories/food-cupboard/coffee/186649?sortBy=favorite"
+  },
+  {
+    "searchTerm": "arabica coffee",
+    "targetPath": "https://groceries.morrisons.com/categories/food-cupboard/coffee/186649?sortBy=favorite"
+  },
+  {
+    "searchTerm": "hypoallergenic cat food",
+    "targetPath": "https://groceries.morrisons.com/search?q=cat+food&sortBy=favorite&sublocationId=faa5062c-e125-4573-a117-2bd36e3bab63"
+  },
+  {
+    "searchTerm": "update app",
+    "targetPath": "https://www.morrisons.com/help/"
+  },
+  {
+    "searchTerm": "wide leg jeans",
+    "targetPath": "https://groceries.morrisons.com/categories/toys-clothing-entertainment/nutmeg-clothing/160745?sortBy=favorite"
+  },
+  {
+    "searchTerm": "collagen peptides",
+    "targetPath": "https://groceries.morrisons.com/search?q=collagen"
+  },
+  {
+    "searchTerm": "leather wipes",
+    "targetPath": "https://groceries.morrisons.com/search?q=wipes&sortBy=favorite&sublocationId=43bedb5f-586e-4e58-85de-d053429e7d74"
+  },
+  {
+    "searchTerm": "denim jacket",
+    "targetPath": "https://groceries.morrisons.com/categories/toys-clothing-entertainment/nutmeg-clothing/160745?sortBy=favorite"
+  },
+  {
+    "searchTerm": "bbq charcoal",
+    "targetPath": "https://groceries.morrisons.com/categories/household/matches-firelighters/102129?source=navigation"
+  },
+  {
+    "searchTerm": "5l water",
+    "targetPath": "https://groceries.morrisons.com/categories/drinks/water/155115"
+  },
+  {
+    "searchTerm": "water 5l",
+    "targetPath": "https://groceries.morrisons.com/categories/drinks/water/155115"
+  },
+  {
+    "searchTerm": "comicrelief",
+    "targetPath": "https://groceries.morrisons.com/categories/toys-entertainment/donate-to-charity/181960?source=navigation"
+  },
+  {
+    "searchTerm": "comic relief",
+    "targetPath": "https://groceries.morrisons.com/categories/toys-entertainment/donate-to-charity/181960?source=navigation"
+  },
+  {
+    "searchTerm": "fish offers",
+    "targetPath": "https://groceries.morrisons.com/promotions/meat-fish/fish-seafood/184367?sortBy=relevance"
+  },
+  {
+    "searchTerm": "baby boy clothing",
+    "targetPath": "https://groceries.morrisons.com/categories/toys-clothing-entertainment/nutmeg-clothing/baby-clothing/191917?sortBy=favorite"
+  },
+  {
+    "searchTerm": "tinned mince",
+    "targetPath": "https://groceries.morrisons.com/search?q=mince&sortBy=favorite&sublocationId=f5e0ed66-44d2-479a-9596-67e596b89411"
+  },
+  {
+    "searchTerm": "medium coffee",
+    "targetPath": "https://groceries.morrisons.com/search?q=ground%20coffee"
+  },
+  {
+    "searchTerm": "high protein dog food",
+    "targetPath": "https://groceries.morrisons.com/search?q=dog+food&sublocationId=137f77ee-7a1b-44d2-ab24-57151039f34d"
+  },
+  {
+    "searchTerm": "pork knuckle",
+    "targetPath": "https://groceries.morrisons.com/search?q=pork&sortBy=favorite&sublocationId=ed0af462-da74-4c28-9db1-9090abf79bd2"
+  },
+  {
+    "searchTerm": "paper plates",
+    "targetPath": "https://groceries.morrisons.com/categories/toys-clothing-entertainment/parties-occasions/party-tableware/plates/166500?source=breadcrumbs"
+  },
+  {
+    "searchTerm": "mini wine",
+    "targetPath": "https://groceries.morrisons.com/categories/beer-wines-spirits/wine-champagne/small-bottles/176444?source=navigation"
+  },
+  {
+    "searchTerm": "little wines",
+    "targetPath": "https://groceries.morrisons.com/categories/beer-wines-spirits/wine-champagne/small-bottles/176444?source=navigation"
+  },
+  {
+    "searchTerm": "small wine",
+    "targetPath": "https://groceries.morrisons.com/categories/beer-wines-spirits/wine-champagne/small-bottles/176444?source=navigation"
+  },
+  {
+    "searchTerm": "small wines",
+    "targetPath": "https://groceries.morrisons.com/categories/beer-wines-spirits/wine-champagne/small-bottles/176444?source=navigation"
+  },
+  {
+    "searchTerm": "little wine",
+    "targetPath": "https://groceries.morrisons.com/categories/beer-wines-spirits/wine-champagne/small-bottles/176444?source=navigation"
+  },
+  {
+    "searchTerm": "mini wines",
+    "targetPath": "https://groceries.morrisons.com/categories/beer-wines-spirits/wine-champagne/small-bottles/176444?source=navigation"
+  },
+  {
+    "searchTerm": "feedback",
+    "targetPath": "https://www.morrisons.com/help/"
+  },
+  {
+    "searchTerm": "help",
+    "targetPath": "https://www.morrisons.com/help/"
+  },
+  {
+    "searchTerm": "how to",
+    "targetPath": "https://www.morrisons.com/help/"
+  },
+  {
+    "searchTerm": "complaint",
+    "targetPath": "https://www.morrisons.com/help/"
+  },
+  {
+    "searchTerm": "website feedback",
+    "targetPath": "https://www.morrisons.com/help/"
+  },
+  {
+    "searchTerm": "help with app",
+    "targetPath": "https://www.morrisons.com/help/"
+  },
+  {
+    "searchTerm": "compliment",
+    "targetPath": "https://www.morrisons.com/help/"
+  },
+  {
+    "searchTerm": "help with website",
+    "targetPath": "https://www.morrisons.com/help/"
+  },
+  {
+    "searchTerm": "app help",
+    "targetPath": "https://www.morrisons.com/help/"
+  },
+  {
+    "searchTerm": "pukka tea",
+    "targetPath": "https://groceries.morrisons.com/search?brands=Pukka&q=pukka%20tea&sortBy=favorite&sublocationId=362c294f-064b-4126-b3a7-b9b6ccafdfbe"
+  },
+  {
+    "searchTerm": "meal deals",
+    "targetPath": "https://groceries.morrisons.com/shop-in-shop/meal-deals?source=IMAGE_CLICKED&sourceEventId=06b7d2ef-c2cd-4530-8492-4753fd477c57&type=componentized"
+  },
+  {
+    "searchTerm": "£10 meal deal",
+    "targetPath": "https://groceries.morrisons.com/shop-in-shop/meal-deals?source=IMAGE_CLICKED&sourceEventId=06b7d2ef-c2cd-4530-8492-4753fd477c57&type=componentized"
+  },
+  {
+    "searchTerm": "meal deal",
+    "targetPath": "https://groceries.morrisons.com/shop-in-shop/meal-deals?source=IMAGE_CLICKED&sourceEventId=06b7d2ef-c2cd-4530-8492-4753fd477c57&type=componentized"
+  },
+  {
+    "searchTerm": "gift card",
+    "targetPath": "https://my.morrisons.com/blog/community/morrisons-gift-cards/"
+  },
+  {
+    "searchTerm": "gift cards",
+    "targetPath": "https://my.morrisons.com/blog/community/morrisons-gift-cards/"
+  },
+  {
+    "searchTerm": "easy note reporter pad",
+    "targetPath": "https://groceries.morrisons.com/categories/home-garden/stationery-home-office/paper-notebooks/157026?source=navigation"
+  },
+  {
+    "searchTerm": "wine of the week",
+    "targetPath": "https://groceries.morrisons.com/promotions/beer-wines-spirits/wine-champagne/176432?sortBy=relevance"
+  },
+  {
+    "searchTerm": "black cottage wine",
+    "targetPath": "https://groceries.morrisons.com/search?q=Sauvignon%20Blanc"
+  },
+  {
+    "searchTerm": "black cottage",
+    "targetPath": "https://groceries.morrisons.com/search?q=Sauvignon%20Blanc"
+  },
+  {
+    "searchTerm": "taste of italy",
+    "targetPath": "https://groceries.morrisons.com/categories/taste-of-italy/28eb3359-86ba-4665-bad8-50062e1f4453?source=IMAGE_CLICKED&sourceEventId=0a3eab5a-6e3b-4654-9e3b-41868904a3ff"
+  },
+  {
+    "searchTerm": "miss rachel",
+    "targetPath": "https://groceries.morrisons.com/categories/toys-entertainment/toys-games/action-toys-figures/166447?source=breadcrumbs"
+  },
+  {
+    "searchTerm": "ms rachel",
+    "targetPath": "https://groceries.morrisons.com/categories/toys-entertainment/toys-games/action-toys-figures/166447?source=breadcrumbs"
+  },
+  {
+    "searchTerm": "baby girl clothes",
+    "targetPath": "https://groceries.morrisons.com/categories/toys-entertainment/clothing/baby-clothing/191917?source=navigation"
+  },
+  {
+    "searchTerm": "lawnmower",
+    "targetPath": "https://groceries.morrisons.com/categories/home-garden/bbq-garden-outdoor-living/161139?source=navigation"
+  },
+  {
+    "searchTerm": "lawnmowers",
+    "targetPath": "https://groceries.morrisons.com/categories/home-garden/bbq-garden-outdoor-living/161139?source=navigation"
+  },
+  {
+    "searchTerm": "lawn mower",
+    "targetPath": "https://groceries.morrisons.com/categories/home-garden/bbq-garden-outdoor-living/161139?source=navigation"
+  },
+  {
+    "searchTerm": "pyrex offer",
+    "targetPath": "https://groceries.morrisons.com/search?q=Pyrex"
+  },
+  {
+    "searchTerm": "mayflower",
+    "targetPath": "https://groceries.morrisons.com/categories/food-cupboard/cooking-sauces-kits/cooking-sauces/182508?sortBy=favorite"
+  },
+  {
+    "searchTerm": "ronseal",
+    "targetPath": "https://groceries.morrisons.com/categories/home-garden/diy/painting-decorating/166428?source=navigation"
+  },
+  {
+    "searchTerm": "dog meat harrison's",
+    "targetPath": "https://groceries.morrisons.com/categories/pet-shop/dog-puppy/dog-food/189465?brands=Harringtons&sortBy=favorite"
+  },
+  {
+    "searchTerm": "garden bench",
+    "targetPath": "https://groceries.morrisons.com/categories/home-garden/bbq-garden-outdoor-living/161139?source=navigation"
+  },
+  {
+    "searchTerm": "bistro table",
+    "targetPath": "https://groceries.morrisons.com/categories/home-garden/bbq-garden-outdoor-living/161139?source=navigation"
+  },
+  {
+    "searchTerm": "buzz ball",
+    "targetPath": "https://groceries.morrisons.com/search?q=buzzball"
+  },
+  {
+    "searchTerm": "steel textilene swing",
+    "targetPath": "https://groceries.morrisons.com/categories/home-garden/bbq-garden-outdoor-living/161139?source=navigation"
+  },
+  {
+    "searchTerm": "sun loungers",
+    "targetPath": "https://groceries.morrisons.com/categories/home-garden/bbq-garden-outdoor-living/161139?source=navigation"
+  },
+  {
+    "searchTerm": "ladies dresses",
+    "targetPath": "https://groceries.morrisons.com/categories/toys-entertainment/clothing/160745"
+  },
+  {
+    "searchTerm": "ladies dress",
+    "targetPath": "https://groceries.morrisons.com/categories/toys-entertainment/clothing/160745"
+  },
+  {
+    "searchTerm": "artic roll",
+    "targetPath": "https://groceries.morrisons.com/search?q=Arctic%20roll"
+  },
+  {
+    "searchTerm": "range toys",
+    "targetPath": "https://groceries.morrisons.com/categories/toys-entertainment/toys-games/166325?source=navigation"
+  },
+  {
+    "searchTerm": "hosepipe",
+    "targetPath": "https://groceries.morrisons.com/categories/home-garden/bbq-garden-outdoor-living/garden-tools-watering/165465?source=navigation"
+  },
+  {
+    "searchTerm": "nutmeg bistro set",
+    "targetPath": "https://groceries.morrisons.com/categories/home-garden/bbq-garden-outdoor-living/161139?source=navigation"
+  },
+  {
+    "searchTerm": "walkers £1",
+    "targetPath": "https://groceries.morrisons.com/search?q=walkers"
+  },
+  {
+    "searchTerm": "walkers",
+    "targetPath": "https://groceries.morrisons.com/search?q=walkers"
+  },
+  {
+    "searchTerm": "topsoil",
+    "targetPath": "https://groceries.morrisons.com/categories/home-garden/bbq-garden-outdoor-living/garden-accessories/165464?source=navigation"
+  },
+  {
+    "searchTerm": "trellis",
+    "targetPath": "https://groceries.morrisons.com/categories/home-garden/bbq-garden-outdoor-living/garden-accessories/165464?source=navigation"
+  },
+  {
+    "searchTerm": "garden bistro set",
+    "targetPath": "https://groceries.morrisons.com/categories/home-garden/bbq-garden-outdoor-living/161139?source=navigation"
+  },
+  {
+    "searchTerm": "hypoallergenic dog treats",
+    "targetPath": "https://groceries.morrisons.com/categories/pet-shop/dog-puppy/dog-food/advanced-nutrition-grain-free/189463?sortBy=favorite"
+  },
+  {
+    "searchTerm": "hypoallergenic dog food",
+    "targetPath": "https://groceries.morrisons.com/categories/pet-shop/dog-puppy/dog-food/advanced-nutrition-grain-free/189463?sortBy=favorite"
+  },
+  {
+    "searchTerm": "cadbury mini eggs",
+    "targetPath": "https://groceries.morrisons.com/categories/chocolate-sweets/chocolate/chocolate-pouches-bags/154781?source=navigation"
+  },
+  {
+    "searchTerm": "biscuits gift set",
+    "targetPath": "https://groceries.morrisons.com/categories/food-cupboard/biscuits/sweet-biscuits/shortbread-luxury-biscuits/182344?source=breadcrumbs"
+  },
+  {
+    "searchTerm": "opening times",
+    "targetPath": "https://my.morrisons.com/storefinder/"
+  },
+  {
+    "searchTerm": "opening time",
+    "targetPath": "https://my.morrisons.com/storefinder/"
+  },
+  {
+    "searchTerm": "pistachio spread",
+    "targetPath": "https://groceries.morrisons.com/categories/food-cupboard/jams-honey-spreads/chocolate-sweet-spreads/chocolate-spreads/104908?source=breadcrumbs"
+  },
+  {
+    "searchTerm": "firepit",
+    "targetPath": "https://groceries.morrisons.com/categories/home-garden/bbq-garden-outdoor-living/161139?source=navigation"
+  },
+  {
+    "searchTerm": "fire pit",
+    "targetPath": "https://groceries.morrisons.com/categories/home-garden/bbq-garden-outdoor-living/161139?source=navigation"
+  },
+  {
+    "searchTerm": "cookie platter",
+    "targetPath": "https://groceries.morrisons.com/categories/food-to-order/cakes-desserts/190868?source=breadcrumbs"
+  },
+  {
+    "searchTerm": "swimming costume",
+    "targetPath": "https://groceries.morrisons.com/search?q=clothing&sortBy=favorite&sublocationId=1aef95ef-a127-466f-96db-a05d93618aee"
+  },
+  {
+    "searchTerm": "women’s dresses",
+    "targetPath": "https://groceries.morrisons.com/categories/toys-entertainment/clothing/womens-clothing/175258?source=navigation"
+  },
+  {
+    "searchTerm": "womens dresses",
+    "targetPath": "https://groceries.morrisons.com/categories/toys-entertainment/clothing/womens-clothing/175258?source=navigation"
+  },
+  {
+    "searchTerm": "face wash men set",
+    "targetPath": "https://groceries.morrisons.com/categories/toiletries-beauty/men-s-toiletries/skincare/181193?source=navigation"
+  },
+  {
+    "searchTerm": "hot chocolate gift set",
+    "targetPath": "https://groceries.morrisons.com/categories/food-cupboard/tea-hot-drinks/hot-chocolate-malts/171785?source=navigation"
+  },
+  {
+    "searchTerm": "nudelsauce",
+    "targetPath": "https://groceries.morrisons.com/categories/world-foods/182137"
+  },
+  {
+    "searchTerm": "tropicana essentials",
+    "targetPath": "https://groceries.morrisons.com/search?q=tropicana"
+  },
+  {
+    "searchTerm": "uncle bens reis",
+    "targetPath": "https://groceries.morrisons.com/search?q=uncle%20bens%20rice"
+  },
+  {
+    "searchTerm": "chocolate hamper",
+    "targetPath": "https://groceries.morrisons.com/categories/chocolate-sweets/chocolate/154776?sortBy=favorite"
+  },
+  {
+    "searchTerm": "fertiggericht",
+    "targetPath": "https://groceries.morrisons.com/search?q=ready%20meal"
+  },
+  {
+    "searchTerm": "sauce für nudeln",
+    "targetPath": "https://groceries.morrisons.com/search?q=noodle"
+  },
+  {
+    "searchTerm": "girl's shorts",
+    "targetPath": "https://groceries.morrisons.com/categories/toys-entertainment/clothing/160745?source=navigation"
+  },
+  {
+    "searchTerm": "girls shorts",
+    "targetPath": "https://groceries.morrisons.com/categories/toys-entertainment/clothing/160745?source=navigation"
+  },
+  {
+    "searchTerm": "men's shorts",
+    "targetPath": "https://groceries.morrisons.com/categories/toys-entertainment/clothing/160745?source=navigation"
+  },
+  {
+    "searchTerm": "crop trousers",
+    "targetPath": "https://groceries.morrisons.com/categories/toys-entertainment/clothing/160745?source=navigation"
+  },
+  {
+    "searchTerm": "t-shirt",
+    "targetPath": "https://groceries.morrisons.com/categories/toys-entertainment/clothing/160745?source=navigation"
+  },
+  {
+    "searchTerm": "kit kat 2 finger 9 pack",
+    "targetPath": "https://groceries.morrisons.com/products/kit-kat-2-finger-milk-chocolate-biscuit-bar-multipack-9-pack/109273846"
+  },
+  {
+    "searchTerm": "microwave oven",
+    "targetPath": "https://groceries.morrisons.com/categories/home-garden/kitchen/small-appliances/166332?sortBy=favorite"
+  },
+  {
+    "searchTerm": "tv magazine",
+    "targetPath": "https://groceries.morrisons.com/categories/toys-entertainment/newsagent-books/tv-listings/169146?source=navigation"
+  },
+  {
+    "searchTerm": "baby boy clothes",
+    "targetPath": "https://groceries.morrisons.com/categories/toys-entertainment/clothing/baby-clothing/191917?sortBy=favorite"
+  },
+  {
+    "searchTerm": "eurovision",
+    "targetPath": "https://groceries.morrisons.com/categories/frozen/party-food/185069?sortBy=favorite"
+  },
+  {
+    "searchTerm": "folding table",
+    "targetPath": "https://groceries.morrisons.com/categories/home-garden/bbq-garden-outdoor-living/161139?source=navigation"
+  },
+  {
+    "searchTerm": "nightwear",
+    "targetPath": "https://groceries.morrisons.com/categories/toys-entertainment/clothing/160745?source=navigation"
+  },
+  {
+    "searchTerm": "jumpsuit",
+    "targetPath": "https://groceries.morrisons.com/categories/toys-entertainment/clothing/160745?source=navigation"
+  },
+  {
+    "searchTerm": "kulfi",
+    "targetPath": "https://groceries.morrisons.com/categories/world-foods/south-asian/chilled/deserts/11d763e4-d6fb-4521-8f0a-8d3419a276b6?sortBy=favorite"
+  },
+  {
+    "searchTerm": "outdoor table and chairs",
+    "targetPath": "https://groceries.morrisons.com/categories/home-garden/bbq-garden-outdoor-living/161139?source=navigation"
+  },
+  {
+    "searchTerm": "chairs and table set",
+    "targetPath": "https://groceries.morrisons.com/categories/home-garden/bbq-garden-outdoor-living/161139?source=navigation"
+  },
+  {
+    "searchTerm": "3 in 1 sand and water bench",
+    "targetPath": "https://groceries.morrisons.com/categories/toys-entertainment/toys-games/sports-outdoor-toys/166448?source=navigation"
+  },
+  {
+    "searchTerm": "water pistol",
+    "targetPath": "https://groceries.morrisons.com/categories/toys-entertainment/toys-games/sports-outdoor-toys/166448?source=navigation"
+  },
+  {
+    "searchTerm": "sand and water bench",
+    "targetPath": "https://groceries.morrisons.com/categories/toys-entertainment/toys-games/sports-outdoor-toys/166448?source=navigation"
+  },
+  {
+    "searchTerm": "mounjaro",
+    "targetPath": "https://groceries.morrisons.com/categories/health-wellbeing-medicines/diet-slimming/171597?source=navigation"
+  },
+  {
+    "searchTerm": "sweet freedom",
+    "targetPath": "https://groceries.morrisons.com/categories/food-cupboard/rice-pudding-desserts/cones-flakes-sauces/sauces/104789?sortBy=favorite"
+  },
+  {
+    "searchTerm": "school shorts",
+    "targetPath": "https://groceries.morrisons.com/categories/toys-entertainment/clothing/boys-school-uniform/160737?source=navigation"
+  },
+  {
+    "searchTerm": "newborn milk",
+    "targetPath": "https://groceries.morrisons.com/categories/baby-toddler/baby-toddler-milk/first-infant-baby-milk-0-6-months/191878?source=navigation"
+  },
+  {
+    "searchTerm": "gazebos",
+    "targetPath": "https://groceries.morrisons.com/categories/home-garden/bbq-garden-outdoor-living/161139?source=navigation"
+  },
+  {
+    "searchTerm": "pyrex offers",
+    "targetPath": "https://groceries.morrisons.com/search?q=Pyrex"
+  },
+  {
+    "searchTerm": "boys school shorts",
+    "targetPath": "https://groceries.morrisons.com/categories/toys-entertainment/clothing/160745?source=navigation"
+  },
+  {
+    "searchTerm": "school jumpers",
+    "targetPath": "https://groceries.morrisons.com/categories/toys-entertainment/clothing/160745?source=navigation"
+  },
+  {
+    "searchTerm": "school shirts",
+    "targetPath": "https://groceries.morrisons.com/categories/toys-entertainment/clothing/160745?source=navigation"
+  },
+  {
+    "searchTerm": "pinafore",
+    "targetPath": "https://groceries.morrisons.com/categories/toys-entertainment/clothing/160745?source=navigation"
+  },
+  {
+    "searchTerm": "boys school shirts",
+    "targetPath": "https://groceries.morrisons.com/categories/toys-entertainment/clothing/160745?source=navigation"
+  },
+  {
+    "searchTerm": "school shirt",
+    "targetPath": "https://groceries.morrisons.com/categories/toys-entertainment/clothing/160745?source=navigation"
+  },
+  {
+    "searchTerm": "chilled dippers",
+    "targetPath": "https://groceries.morrisons.com/categories/frozen/chicken-meat/breaded-chicken/chicken-dippers-nuggets-shaped/185002?source=breadcrumbs"
+  },
+  {
+    "searchTerm": "hairball treats",
+    "targetPath": "https://groceries.morrisons.com/search?q=Cat%20Treats"
+  },
+  {
+    "searchTerm": "men gift ideas",
+    "targetPath": "https://groceries.morrisons.com/categories/father-s-day/bd323b0b-5e4c-4248-a502-d3211ee57589?source=IMAGE_CLICKED&sourceEventId=ce6e7d23-b5c8-4b0c-904a-7dd70a923b07"
+  },
+  {
+    "searchTerm": "monkey smoothies",
+    "targetPath": "https://groceries.morrisons.com/search?q=kids%20smoothies"
+  },
+  {
+    "searchTerm": "reduced fat crisps",
+    "targetPath": "https://groceries.morrisons.com/categories/food-cupboard/crisps/healthier-crisps/186708?source=navigation"
+  },
+  {
+    "searchTerm": "sauce fã¼r nudeln",
+    "targetPath": "https://groceries.morrisons.com/categories/world-foods/182137?source=navigation"
+  },
+  {
+    "searchTerm": "rubenâ€™s",
+    "targetPath": "https://groceries.morrisons.com/search?q=Ribena"
+  },
+  {
+    "searchTerm": "baby milk carton",
+    "targetPath": "https://groceries.morrisons.com/categories/baby-toddler/baby-toddler-milk/191882"
+  },
+  {
+    "searchTerm": "doom bar zero",
+    "targetPath": "https://groceries.morrisons.com/search?q=doom%20bar"
+  },
+  {
+    "searchTerm": "fertiggerichte fã¼r mikrowelle",
+    "targetPath": "https://groceries.morrisons.com/categories/world-foods/182137?source=navigation"
+  },
+  {
+    "searchTerm": "fertiggerichte",
+    "targetPath": "https://groceries.morrisons.com/categories/world-foods/182137?source=navigation"
+  },
+  {
+    "searchTerm": "men gift sets for him birthday",
+    "targetPath": "https://groceries.morrisons.com/categories/toiletries-beauty/gifting-fragrances/180872"
+  },
+  {
+    "searchTerm": "bens original express reis",
+    "targetPath": "https://groceries.morrisons.com/search?q=bens%20original%20kochbeutel"
+  },
+  {
+    "searchTerm": "sacla pot",
+    "targetPath": "https://groceries.morrisons.com/search?q=pasta%20pot&sortBy=favorite&sublocationId=2f4328e3-f055-46a1-b8df-aa77744a9bd3"
+  },
+  {
+    "searchTerm": "pasta pots",
+    "targetPath": "https://groceries.morrisons.com/search?q=pasta%20pot&sortBy=favorite&sublocationId=2f4328e3-f055-46a1-b8df-aa77744a9bd3"
+  },
+  {
+    "searchTerm": "sacla pots",
+    "targetPath": "https://groceries.morrisons.com/search?q=pasta%20pot&sortBy=favorite&sublocationId=2f4328e3-f055-46a1-b8df-aa77744a9bd3"
+  },
+  {
+    "searchTerm": "pasta pot",
+    "targetPath": "https://groceries.morrisons.com/search?q=pasta%20pot&sortBy=favorite&sublocationId=2f4328e3-f055-46a1-b8df-aa77744a9bd3"
+  },
+  {
+    "searchTerm": "party food bundle",
+    "targetPath": "https://groceries.morrisons.com/shop-in-shop/food-to-order?source=header%20button"
+  },
+  {
+    "searchTerm": "rotisserie",
+    "targetPath": "https://groceries.morrisons.com/categories/home-garden/bbq-garden-outdoor-living/161139?source=navigation"
+  },
+  {
+    "searchTerm": "patio chairs",
+    "targetPath": "https://groceries.morrisons.com/categories/home-garden/bbq-garden-outdoor-living/161139?source=navigation"
+  },
+  {
+    "searchTerm": "tcp",
+    "targetPath": "https://groceries.morrisons.com/categories/health-wellbeing-medicines/first-aid/antiseptic/171636?source=navigation"
+  },
+  {
+    "searchTerm": "sandpit",
+    "targetPath": "https://groceries.morrisons.com/categories/home-garden/bbq-garden-outdoor-living/outdoor-toys/161150?source=navigation"
+  },
+  {
+    "searchTerm": "uncle bens kochbeutel",
+    "targetPath": "https://groceries.morrisons.com/search?q=uncle%20bens"
+  },
+  {
+    "searchTerm": "express rice",
+    "targetPath": "https://groceries.morrisons.com/search?q=Microwave%20Rice"
+  },
+  {
+    "searchTerm": "expressreis",
+    "targetPath": "https://groceries.morrisons.com/search?q=Microwave%20Rice"
+  },
+  {
+    "searchTerm": "cracker selection box",
+    "targetPath": "https://groceries.morrisons.com/search?q=crackers"
+  },
+  {
+    "searchTerm": "pink heart cake",
+    "targetPath": "https://groceries.morrisons.com/search?q=Celebration%20Cake"
+  },
+  {
+    "searchTerm": "san benedetto",
+    "targetPath": "https://groceries.morrisons.com/search?q=mineral%20water"
+  },
+  {
+    "searchTerm": "more card stamps",
+    "targetPath": "https://groceries.morrisons.com/categories/more-card/bd2cadd3-9cd7-44f7-b304-5f238bd0f742?source=navigation"
+  },
+  {
+    "searchTerm": "stitch cake",
+    "targetPath": "https://groceries.morrisons.com/search?q=Celebration%20Cake"
+  },
+  {
+    "searchTerm": "savers coffee",
+    "targetPath": "https://groceries.morrisons.com/categories/food-cupboard/coffee/186649?source=navigation"
+  },
+  {
+    "searchTerm": "absorbent underwear",
+    "targetPath": "https://groceries.morrisons.com/categories/toiletries-beauty/period-products/sustainables-and-reusables/181262?sortBy=favorite"
+  },
+  {
+    "searchTerm": "dilluting",
+    "targetPath": "https://groceries.morrisons.com/categories/drinks/squash/155111?source=navigation"
+  },
+  {
+    "searchTerm": "small kibble dog food",
+    "targetPath": "https://groceries.morrisons.com/categories/pet-shop/dog-puppy/dog-food/dry-dog-food/189458?sortBy=favorite"
+  },
+  {
+    "searchTerm": "kibble",
+    "targetPath": "https://groceries.morrisons.com/categories/pet-shop/dog-puppy/dog-food/dry-dog-food/189458?sortBy=favorite"
+  },
+  {
+    "searchTerm": "premium canned ale",
+    "targetPath": "https://groceries.morrisons.com/search?q=canned%20ale&sortBy=favorite&sublocationId=dbab783e-da66-40a3-aceb-1bf94a1f310a"
+  },
+  {
+    "searchTerm": "canned ale",
+    "targetPath": "https://groceries.morrisons.com/search?q=canned%20ale&sortBy=favorite&sublocationId=dbab783e-da66-40a3-aceb-1bf94a1f310a"
+  },
+  {
+    "searchTerm": "organic baby ready meals",
+    "targetPath": "https://groceries.morrisons.com/categories/baby-toddler/baby-toddler-food-drinks/177602?dietaryAndLifestyle=organic&sortBy=favorite"
+  },
+  {
+    "searchTerm": "patio sets",
+    "targetPath": "https://groceries.morrisons.com/categories/home-garden/bbq-garden-outdoor-living/161139?source=GRID_IMAGE"
+  },
+  {
+    "searchTerm": "gazebo",
+    "targetPath": "https://groceries.morrisons.com/categories/home-garden/bbq-garden-outdoor-living/161139?source=GRID_IMAGE"
+  },
+  {
+    "searchTerm": "outside furniture",
+    "targetPath": "https://groceries.morrisons.com/categories/home-garden/bbq-garden-outdoor-living/161139?source=GRID_IMAGE"
+  },
+  {
+    "searchTerm": "deck chairs",
+    "targetPath": "https://groceries.morrisons.com/categories/home-garden/bbq-garden-outdoor-living/161139?source=GRID_IMAGE"
+  },
+  {
+    "searchTerm": "garden umbrella",
+    "targetPath": "https://groceries.morrisons.com/categories/home-garden/bbq-garden-outdoor-living/161139?source=GRID_IMAGE"
+  },
+  {
+    "searchTerm": "garden parasol",
+    "targetPath": "https://groceries.morrisons.com/categories/home-garden/bbq-garden-outdoor-living/161139?source=GRID_IMAGE"
+  },
+  {
+    "searchTerm": "outdoor seating",
+    "targetPath": "https://groceries.morrisons.com/categories/home-garden/bbq-garden-outdoor-living/161139?source=GRID_IMAGE"
+  },
+  {
+    "searchTerm": "storage bench",
+    "targetPath": "https://groceries.morrisons.com/categories/home-garden/bbq-garden-outdoor-living/161139?source=GRID_IMAGE"
+  },
+  {
+    "searchTerm": "picnic table",
+    "targetPath": "https://groceries.morrisons.com/categories/home-garden/bbq-garden-outdoor-living/161139?source=GRID_IMAGE"
+  },
+  {
+    "searchTerm": "outdoor living",
+    "targetPath": "https://groceries.morrisons.com/categories/home-garden/bbq-garden-outdoor-living/161139?source=GRID_IMAGE"
+  },
+  {
+    "searchTerm": "garden furniture",
+    "targetPath": "https://groceries.morrisons.com/categories/home-garden/bbq-garden-outdoor-living/161139?source=GRID_IMAGE"
+  },
+  {
+    "searchTerm": "pop up gazebo",
+    "targetPath": "https://groceries.morrisons.com/categories/home-garden/bbq-garden-outdoor-living/161139?source=GRID_IMAGE"
+  },
+  {
+    "searchTerm": "hanging egg chair",
+    "targetPath": "https://groceries.morrisons.com/categories/home-garden/bbq-garden-outdoor-living/161139?source=GRID_IMAGE"
+  },
+  {
+    "searchTerm": "egg chair",
+    "targetPath": "https://groceries.morrisons.com/categories/home-garden/bbq-garden-outdoor-living/161139?source=GRID_IMAGE"
+  },
+  {
+    "searchTerm": "table chairs",
+    "targetPath": "https://groceries.morrisons.com/categories/home-garden/bbq-garden-outdoor-living/161139?source=GRID_IMAGE"
+  },
+  {
+    "searchTerm": "sunlounger",
+    "targetPath": "https://groceries.morrisons.com/categories/home-garden/bbq-garden-outdoor-living/161139?source=GRID_IMAGE"
+  },
+  {
+    "searchTerm": "patio furniture",
+    "targetPath": "https://groceries.morrisons.com/categories/home-garden/bbq-garden-outdoor-living/161139?source=GRID_IMAGE"
+  },
+  {
+    "searchTerm": "garden patio set",
+    "targetPath": "https://groceries.morrisons.com/categories/home-garden/bbq-garden-outdoor-living/161139?source=GRID_IMAGE"
+  },
+  {
+    "searchTerm": "lounge set",
+    "targetPath": "https://groceries.morrisons.com/categories/home-garden/bbq-garden-outdoor-living/161139?source=GRID_IMAGE"
+  },
+  {
+    "searchTerm": "home and garden",
+    "targetPath": "https://groceries.morrisons.com/categories/home-garden/166274?source=navigation"
+  },
+  {
+    "searchTerm": "ottoman",
+    "targetPath": "https://groceries.morrisons.com/categories/home-garden/166274?source=navigation"
+  },
+  {
+    "searchTerm": "ottoman storage",
+    "targetPath": "https://groceries.morrisons.com/categories/home-garden/166274?source=navigation"
+  },
+  {
+    "searchTerm": "silver polish",
+    "targetPath": "https://groceries.morrisons.com/categories/household/cleaning-cupboard/polish/102066?source=navigation"
+  },
+  {
+    "searchTerm": "dried peas",
+    "targetPath": "https://groceries.morrisons.com/categories/food-cupboard/rice-pasta-noodles-pulses/pulses/102610?source=breadcrumbs"
+  },
+  {
+    "searchTerm": "televisions",
+    "targetPath": "https://groceries.morrisons.com/categories/toys-entertainment/technology-electricals/166510?source=navigation"
+  },
+  {
+    "searchTerm": "destined rivals",
+    "targetPath": "https://groceries.morrisons.com/search?q=pokemon&sortBy=favorite&sublocationId=8473b653-5170-493a-9a46-c99c0820f9f4"
+  },
+  {
+    "searchTerm": "pokemon destined rivals",
+    "targetPath": "https://groceries.morrisons.com/search?q=pokemon&sortBy=favorite&sublocationId=8473b653-5170-493a-9a46-c99c0820f9f4"
+  },
+  {
+    "searchTerm": "finasteride",
+    "targetPath": "https://groceries.morrisons.com/categories/health-wellbeing-medicines/medicated-skin-hair/171604?sortBy=favorite"
+  },
+  {
+    "searchTerm": "belazu",
+    "targetPath": "https://groceries.morrisons.com/categories/food-cupboard/pickled-foods/102715?sortBy=favorite"
+  },
+  {
+    "searchTerm": "lugg venus",
+    "targetPath": "https://groceries.morrisons.com/categories/events-inspiration-ways-to-save/summer-shop/holiday-shop/b88ba200-91eb-4b51-a206-955576a491d6?source=navigation"
+  },
+  {
+    "searchTerm": "hand luggage",
+    "targetPath": "https://groceries.morrisons.com/categories/events-inspiration-ways-to-save/summer-shop/holiday-shop/b88ba200-91eb-4b51-a206-955576a491d6?source=navigation"
+  },
+  {
+    "searchTerm": "travel luggage",
+    "targetPath": "https://groceries.morrisons.com/categories/events-inspiration-ways-to-save/summer-shop/holiday-shop/b88ba200-91eb-4b51-a206-955576a491d6?source=navigation"
+  },
+  {
+    "searchTerm": "wooden sleepers",
+    "targetPath": "https://groceries.morrisons.com/categories/home-garden/diy/166322?source=navigation"
+  },
+  {
+    "searchTerm": "bagel seasoning",
+    "targetPath": "https://groceries.morrisons.com/categories/food-cupboard/cooking-ingredients/seasonings-spices-dried-chillies-curry-powders/102814?source=navigation"
+  },
+  {
+    "searchTerm": "quality rump",
+    "targetPath": "https://groceries.morrisons.com/search?q=rump"
+  },
+  {
+    "searchTerm": "microwave",
+    "targetPath": "https://groceries.morrisons.com/categories/home-garden/kitchen/small-appliances/166332?source=navigation"
+  },
+  {
+    "searchTerm": "digital microwave",
+    "targetPath": "https://groceries.morrisons.com/categories/home-garden/kitchen/small-appliances/166332?source=navigation"
+  },
+  {
+    "searchTerm": "dog christmas",
+    "targetPath": "https://groceries.morrisons.com/categories/pet-shop/dog-puppy/dog-care-toys-accessories/189475?source=navigation"
+  },
+  {
+    "searchTerm": "baby sleeping bag",
+    "targetPath": "https://groceries.morrisons.com/categories/toys-entertainment/clothing/baby-clothing/191917?source=navigation"
+  },
+  {
+    "searchTerm": "kids table",
+    "targetPath": "https://groceries.morrisons.com/categories/home-garden/bbq-garden-outdoor-living/161139?source=navigation"
+  },
+  {
+    "searchTerm": "toblerone 4.5kg",
+    "targetPath": "https://groceries.morrisons.com/search?brands=Toblerone&q=Toblerone&sortBy=favorite"
+  },
+  {
+    "searchTerm": "red bull",
+    "targetPath": "https://groceries.morrisons.com/search?brands=Red%20Bul%2CRed%20Bull&q=red%20bull&sortBy=favorite"
+  },
+  {
+    "searchTerm": "fexofenadine",
+    "targetPath": "https://groceries.morrisons.com/categories/health-wellbeing-medicines/allergy-hay-fever-relief/tablets/171612?source=breadcrumbs"
+  },
+  {
+    "searchTerm": "butane",
+    "targetPath": "https://groceries.morrisons.com/categories/home-garden/bbq-garden-outdoor-living/garden-accessories/165464?source=navigation"
+  },
+  {
+    "searchTerm": "glenlivet",
+    "targetPath": "https://groceries.morrisons.com/search?brands=The%20Glenlivet&q=glenlivet&sortBy=favorite"
+  },
+  {
+    "searchTerm": "lambs rum",
+    "targetPath": "https://groceries.morrisons.com/search?brands=Lamb%27s&q=lambs%20rum&sortBy=favorite"
+  },
+  {
+    "searchTerm": "lamb's rum",
+    "targetPath": "https://groceries.morrisons.com/search?brands=Lamb%27s&q=lambs%20rum&sortBy=favorite"
+  },
+  {
+    "searchTerm": "daewoo",
+    "targetPath": "https://groceries.morrisons.com/categories/home-garden/kitchen/small-appliances/166332?source=navigation"
+  },
+  {
+    "searchTerm": "beyond meat",
+    "targetPath": "https://groceries.morrisons.com/search?q=beyond"
+  },
+  {
+    "searchTerm": "vegan mince",
+    "targetPath": "https://groceries.morrisons.com/categories/frozen-food/vegan/mince-fillets-pieces/192320?source=navigation"
+  },
+  {
+    "searchTerm": "50inch tv",
+    "targetPath": "https://groceries.morrisons.com/categories/toys-entertainment/technology-electricals/166510?source=navigation"
+  },
+  {
+    "searchTerm": "50 inch tv",
+    "targetPath": "https://groceries.morrisons.com/categories/toys-entertainment/technology-electricals/166510?source=navigation"
+  },
+  {
+    "searchTerm": "samsung tv",
+    "targetPath": "https://groceries.morrisons.com/categories/toys-entertainment/technology-electricals/166510?source=navigation"
+  },
+  {
+    "searchTerm": 
